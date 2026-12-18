@@ -1,0 +1,65 @@
+/* Tab proses + ringkasan statistik dashboard */
+.ds-wrap{margin:0 0 16px}
+.ds-tabs{display:flex;gap:6px;overflow-x:auto;padding:0 0 8px;margin-bottom:12px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.ds-tab{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;border:1px solid #dfe7ef;background:#fff;color:#455468;border-radius:10px;padding:9px 13px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.ds-tab b{background:#eef3f8;color:#52657b;border-radius:20px;padding:1px 8px;font-size:11px}
+.ds-tab:hover{border-color:#1479e8}
+.ds-tab.on{background:#10638b;border-color:#10638b;color:#fff}
+.ds-tab.on b{background:#ffffff30;color:#fff}
+.ds-tab.zero:not(.on){opacity:.6}
+.ds-ico{font-size:14px}
+.ds-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:2px 0 10px;flex-wrap:wrap}
+.ds-head h3{margin:0;font-size:15px}
+.ds-head span{color:#8290a3;font-size:12px}
+.ds-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:10px}
+.ds-kpi{background:#fff;border:1px solid #e6edf4;border-left:4px solid #c5d3e2;border-radius:12px;padding:12px 14px;text-align:left;font:inherit;color:inherit;display:flex;flex-direction:column;gap:3px;min-width:0}
+button.ds-kpi{cursor:pointer}
+button.ds-kpi:hover{box-shadow:0 4px 14px #24364b14}
+.ds-k-l{font-size:12px;color:#718096;font-weight:600}
+.ds-k-v{font-size:24px;line-height:1.1}
+.ds-k-s{font-size:11px;color:#8a97a6}
+.k-blue{border-left-color:#1479e8}.k-progress{border-left-color:#e8a317}.k-done{border-left-color:#22a06b}.k-planning{border-left-color:#8a97a6}.k-warn{border-left-color:#d64545}
+.ds-card{background:#fff;border:1px solid #e6edf4;border-radius:12px;padding:14px 16px;min-width:0}
+.ds-wide{margin-bottom:10px}
+.ds-ct{font-size:13px;font-weight:800;margin-bottom:10px}
+.ds-ct small{font-weight:500;color:#8a97a6;margin-left:6px}
+.ds-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ds-span2{grid-column:span 2}
+.ds-bar{display:flex;height:14px;border-radius:8px;overflow:hidden;background:#eef3f8}
+.seg,.dot{display:block}
+.seg.planning,.dot.planning{background:#9aa7b6}.seg.progress,.dot.progress{background:#e8a317}.seg.done,.dot.done{background:#22a06b}.seg.pending,.dot.pending{background:#d6762e}.seg.cancel,.dot.cancel{background:#d64545}
+.ds-legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:10px;font-size:12px;color:#52657b}
+.ds-legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{width:9px;height:9px;border-radius:50%}
+.ds-scroll{overflow-x:auto}
+.ds-tbl{width:100%;border-collapse:collapse;font-size:12px}
+.ds-tbl th{text-align:left;color:#8290a3;font-weight:700;padding:6px 8px;border-bottom:1px solid #e6edf4;white-space:nowrap}
+.ds-tbl td{padding:8px;border-bottom:1px solid #f0f4f8;white-space:nowrap}
+.ds-tbl tbody tr{cursor:pointer}.ds-tbl tbody tr:hover{background:#f5f9ff}.ds-tbl tr.zero td{color:#9aa7b6}
+.ds-pc{display:flex;align-items:center;gap:8px;min-width:120px}
+.ds-mini{flex:1;height:7px;background:#eef3f8;border-radius:6px;overflow:hidden}.ds-mini i{display:block;height:100%;background:#1479e8}
+.ds-issues{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.ds-iss{background:#f4f7fb;border-radius:9px;padding:9px 4px;text-align:center}
+.ds-iss b{display:block;font-size:18px}.ds-iss span{font-size:10px;color:#718096}
+.ds-ok{color:#2f855a;font-size:12px;background:#f0faf4;border-radius:9px;padding:12px}
+.ds-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+.ds-list button{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;background:#f7f9fc;border:0;border-radius:8px;padding:8px 10px;font:inherit;font-size:12px;cursor:pointer;color:inherit}
+.ds-list button:hover{background:#eaf2fd}
+.ds-list span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#52657b}
+.ds-list em{font-style:normal;font-weight:700;font-size:11px;color:#52657b}
+.ds-list em.bad{color:#c83e39}.ds-list em.warn{color:#b9770e}
+.ds-ring{--v:0;width:96px;height:96px;margin:4px auto 8px;border-radius:50%;background:conic-gradient(#22a06b calc(var(--v)*1%),#eef3f8 0);display:grid;place-items:center;position:relative}
+.ds-ring:before{content:"";position:absolute;inset:11px;background:#fff;border-radius:50%}
+.ds-ring b{position:relative;font-size:19px}
+.ds-ring-t{text-align:center;font-size:12px;color:#52657b}
+.ds-empty{background:#fff;border:1px dashed #cdd9e6;border-radius:12px;padding:26px 18px;text-align:center;display:flex;flex-direction:column;gap:6px;color:#718096;font-size:12px}
+.ds-empty strong{color:#182433;font-size:14px}
+.pr-chip{display:inline-block;margin-top:4px;background:#e8f1fd;color:#1459a8;border-radius:6px;padding:2px 7px;font-size:10px;font-weight:700}
+.pr-chip.none{background:#f0f2f5;color:#8a97a6}
+@media (max-width:900px){.ds-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.ds-grid{grid-template-columns:1fr}.ds-span2{grid-column:auto}}
+@media (max-width:650px){.ds-tab{font-size:14px;padding:10px 13px}.ds-k-v{font-size:26px}.ds-k-l,.ds-k-s{font-size:12px}.ds-tbl,.ds-list button{font-size:13px}.ds-issues{grid-template-columns:repeat(5,minmax(0,1fr))}.ds-iss span{font-size:11px}}
+/* kolom Proses di form Tambah Pekerjaan */
+.m-field select{width:100%;min-width:0;height:42px;background:#fff;border:1px solid #dfe7ef;border-radius:9px;padding:0 10px;color:#354356;outline:none;font:inherit}
+.m-field select:focus{border-color:#8fbdf5;box-shadow:0 0 0 3px #e4f0ff}
+.manual-grid.six .c9{grid-column:span 9}
+@media (max-width:900px){.manual-grid.six .c9{grid-column:1/-1}}

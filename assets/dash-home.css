@@ -1,0 +1,43 @@
+/* Dashboard ringkas + menu proses */
+.pm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 20px}
+.pm-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-height:104px;padding:14px 8px;background:#fff;border:2px solid #d9e3ee;border-radius:16px;color:#263747;text-decoration:none;font-weight:700;font-size:13px;line-height:1.25;text-align:center;transition:border-color .15s,box-shadow .15s,transform .15s}
+.pm-btn:hover{border-color:#10638b;color:#10638b;transform:translateY(-1px);box-shadow:0 6px 16px #24364b14}
+.pm-ico{display:grid;place-items:center;width:32px;height:32px;line-height:1}
+.pm-ico svg{width:100%;height:100%;display:block}
+.pm-btn.on,.pm-btn.on:hover{background:#10638b;border-color:#10638b;color:#fff;transform:none;box-shadow:none}
+.pm-compact{display:flex;gap:6px;overflow-x:auto;padding:0 0 8px;margin:0 0 12px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.pm-compact .pm-btn{flex:0 0 auto;flex-direction:row;min-height:0;padding:9px 13px;border-width:1px;border-radius:10px;gap:7px;white-space:nowrap}
+.pm-compact .pm-btn:hover{transform:none;box-shadow:none}
+.pm-compact .pm-ico{width:17px;height:17px}
+.dh-head{margin-top:6px}
+.dh-date{display:inline-flex;align-items:center;gap:8px;color:#8290a3;font-size:12px}
+.dh-date input{height:34px;border:1px solid #dfe7ef;border-radius:8px;padding:0 8px;font:inherit;color:#354356;background:#fff}
+.dh-kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:10px}
+.dh .ds-tbl{min-width:0;width:100%}.dh .ds-tbl tbody tr{cursor:default}.dh .ds-tbl tbody tr:hover{background:none}
+@media (max-width:650px){
+  .pm{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pm-compact{display:flex}
+  .pm-compact .pm-btn{font-size:14px}
+  .dh-kpis{display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .dh-kpis .ds-kpi{flex:0 0 112px}
+}
+
+/* tombol kembali di halaman proses */
+.back-btn{margin-bottom:12px}
+.hbtn.ghost{background:#fff;border-color:#d9e3ee;color:#263747}
+.hbtn.ghost:hover{border-color:#10638b;color:#10638b}
+
+/* Ikon proses (SVG garis, warna per proses) */
+.pm-ico svg,.pi{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pm:not(.pm-compact) .pm-ico{width:46px;height:46px;border-radius:14px;padding:10px;background:var(--ic-bg,#eef3f8);color:var(--ic,#3f5368)}
+.pm-btn.on .pm-ico{background:#ffffff26;color:#fff}
+.pm-compact .pm-ico{color:var(--ic,#3f5368)}
+.pm-compact .pm-btn.on .pm-ico{color:#fff}
+.pm-btn:hover .pm-ico{transform:scale(1.06)}
+.pm-ico{transition:transform .15s}
+.pi{width:17px;height:17px;vertical-align:-3px;margin-right:4px;color:var(--ic,#3f5368)}
+.c-full{--ic:#10638b;--ic-bg:#e3f1f8}.c-rangka{--ic:#5b5fc7;--ic-bg:#ececfb}.c-cetak{--ic:#0f8f8f;--ic-bg:#dff5f3}
+.c-cutting{--ic:#d6452d;--ic-bg:#fde8e4}.c-setting{--ic:#c47a0a;--ic-bg:#fdf1db}.c-finishing{--ic:#b4379b;--ic-bg:#f9e6f4}
+.c-moulding{--ic:#2f8f4e;--ic-bg:#e2f4e8}.c-repair{--ic:#4a5d73;--ic-bg:#e9eef3}.c-none{--ic:#8a97a6}
+.pm-btn.on .pm-ico.c-full,.pm-btn.on .pm-ico[class*="c-"]{--ic:#fff}
+.pm-ico{box-sizing:border-box}
